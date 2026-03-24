@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CULINA BRUTALISM | Premium Recipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-brutal-white">
+  
+  <!-- Marquee Header -->
+  <div class="bg-brutal-black text-brutal-white py-2 overflow-hidden brutal-border-b">
+    <div class="animate-marquee">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <nav class="grid md:grid-cols-4 brutal-border-b sticky top-0 z-40 bg-brutal-white">
+    <div class="md:col-span-1 p-6 brutal-border-r flex items-center justify-between md:justify-start gap-4">
+      <h1 class="font-display text-4xl uppercase leading-none tracking-tighter">CULINA</h1>
+      <div class="w-8 h-8 bg-brutal-orange brutal-border" style="width: 2rem; height: 2rem;"></div>
+    </div>
+    
+    <div class="md:col-span-2 brutal-border-r flex items-center px-6 py-4 md:py-0">
+      <div class="relative w-full flex items-center">
+        <div id="search-icon-container" class="mr-2"></div>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="SEARCH RECIPES..."
+          class="w-full py-2 bg-transparent font-mono text-sm uppercase focus:outline-none search-input"
+        />
+      </div>
+    </div>
+
+    <div class="md:col-span-1 flex items-center justify-center p-6 bg-brutal-orange text-brutal-white font-display text-xl uppercase tracking-widest cursor-pointer hover:bg-brutal-black transition-colors">
+      Join Club
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero-section" class="brutal-border-b">
+    <div class="grid lg:grid-cols-2">
+      <div class="p-8 md:p-16 brutal-border-r flex flex-col justify-center">
+        <span class="font-mono text-xs uppercase tracking-[0.3em] mb-6 block text-brutal-orange font-bold">
+          // Featured Recipe of the Week
+        </span>
+        <h2 class="font-display text-[12vw] lg:text-[8vw] leading-[0.85] uppercase mb-8 tracking-tighter" style="font-size: clamp(3rem, 10vw, 8vw);">
+          BERRY<br />BLAST
+        </h2>
+        <p class="font-sans text-lg max-w-md mb-10 leading-tight">
+          A nutrient-dense powerhouse designed for the modern palate. Bold flavors, zero compromise.
+        </p>
+        <button 
+          id="hero-get-recipe"
+          class="w-fit brutal-border px-8 py-4 font-display text-2xl uppercase hero-btn transition-all"
+        >
+          Get Recipe
+        </button>
+      </div>
+      <div class="relative aspect-square lg:aspect-auto h-full overflow-hidden bg-brutal-black" style="min-height: 400px;">
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=2070"
+          alt="Hero"
+          class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 opacity-80 hover:opacity-100"
+          referrerpolicy="no-referrer"
+        />
+        <div class="absolute top-8 right-8 bg-brutal-white brutal-border p-4 rotate-12 font-display text-2xl uppercase">
+          New!
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Filter -->
+  <div id="category-container" class="grid grid-cols-2 md:grid-cols-6 brutal-border-b">
+    <!-- Injected by JS -->
+  </div>
+
+  <!-- Recipe Grid -->
+  <main id="recipe-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+    <!-- Injected by JS -->
+  </main>
+
+  <!-- Empty State -->
+  <div id="empty-state" class="py-40 text-center brutal-border-b" style="display: none;">
+    <h4 class="font-display text-8xl uppercase opacity-10">Empty</h4>
+    <p class="font-mono text-sm uppercase tracking-widest mt-4">No results found for your query.</p>
+  </div>
+
+  <!-- Recipe Detail Modal -->
+  <div id="modal-overlay" class="fixed inset-0 z-50 flex items-center justify-end modal-overlay">
+    <div id="modal-content" class="relative bg-brutal-white w-full max-w-2xl h-full brutal-border-l overflow-y-auto modal-content">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-brutal-black text-brutal-white p-12 md:p-24">
+    <div class="grid md:grid-cols-2 gap-12 items-end">
+      <div>
+        <h2 class="font-display text-[15vw] leading-[0.8] uppercase tracking-tighter mb-8" style="font-size: clamp(3rem, 15vw, 15vw);">
+          STAY<br />HUNGRY
+        </h2>
+        <p class="font-mono text-sm uppercase tracking-widest opacity-60">
+          © 2026 Culina Brutalism. All rights reserved.
+        </p>
+      </div>
+      <div class="flex md:items-end" style="flex-direction: column; gap: 1rem;">
+        <a href="#" class="font-display text-4xl uppercase hover:text-brutal-orange transition-colors">Instagram</a>
+        <a href="#" class="font-display text-4xl uppercase hover:text-brutal-orange transition-colors">Twitter</a>
+        <a href="#" class="font-display text-4xl uppercase hover:text-brutal-orange transition-colors">Newsletter</a>
+        <a href="#" class="font-display text-4xl uppercase hover:text-brutal-orange transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
